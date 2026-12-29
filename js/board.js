@@ -68,3 +68,7 @@ const sayTap=n=>{const l=spell(n.m);tipLock=performance.now()+1800;$('tip').text
 $('fb').addEventListener('pointerdown',e=>{const n=pick(e);if(!n)return;e.preventDefault();stopPlay();try{$('fb').setPointerCapture(e.pointerId)}catch(_){}held?.v.stop();held={v:voice(n.m),m:n.m};mute=Infinity;sayTap(n)});
 $('fb').addEventListener('pointermove',e=>{if(!held)return;const n=pick(e);if(n&&n.m!==held.m){held.v.stop(.05);held={v:voice(n.m),m:n.m};sayTap(n)}});
 for(const t of['pointerup','pointercancel','lostpointercapture'])$('fb').addEventListener(t,()=>{if(!held)return;held.v.stop();held=null;mute=performance.now()+400});
+$('fb').addEventListener('touchstart',e=>e.preventDefault(),{passive:false}); // iPhone: no magnifying glass on a long press
+// A long press must not open the browser's menu. Right click with a mouse still works, and so does pasting in a text field.
+let byTouch=false;addEventListener('pointerdown',e=>byTouch=e.pointerType!=='mouse',true);
+addEventListener('contextmenu',e=>{if(byTouch&&!e.target.closest('input'))e.preventDefault()});
