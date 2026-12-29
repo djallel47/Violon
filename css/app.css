@@ -16,6 +16,8 @@ svg.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;strok
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 /* ---- stage ---- */
+/* holding a finger down plays a note: no text selection, no pop-up menu */
+.stage,.full{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.full input{user-select:text;-webkit-user-select:text}
 .stage{background:var(--wine);color:var(--pale);padding-block:18px 26px}
 .top{display:flex;gap:12px 14px;align-items:center}
 .top h1{flex:1}
