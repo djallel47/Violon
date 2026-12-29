@@ -72,7 +72,7 @@ The app keeps a spare copy of the progress, made daily and before each upgrade, 
 | `js/exercises.js` | Scales, arpeggios and other exercises |
 | `js/board.js`, `js/staff.js`, `js/glyphs.js` | Fingerboard, sheet music, music symbols |
 | `js/follow.js` | Follows the player and judges each note |
-| `js/sound.js` | Plays notes and pieces aloud |
+| `js/sound.js`, `sounds/` | Plays notes and pieces aloud, with the recorded instruments |
 | `js/strings.js` | Metronome and open strings |
 | `js/progress.js` | Practice time, results, backup |
 | `js/ui.js` | Buttons, menus, start |

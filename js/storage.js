@@ -12,7 +12,7 @@ const KEY='violin-trainer-v1', SPARE='violin-trainer-backup', VERSION=4;
 
 const DEFAULTS=()=>({v:VERSION,
   // settings
-  names:'sol',lang:'fr',nn:'all',ex:'strings',lastEx:'strings',lastPiece:'',mins:5,steps:4,snd:true,pos:1,str:0,part:0,key:'G',bpm:60,a4:440,tol:'20',hold:'60',dots:'f',open:true,show:true,sens:6,
+  names:'sol',lang:'fr',nn:'all',ex:'strings',lastEx:'strings',lastPiece:'',mins:5,steps:4,snd:true,sound:'violin',pos:1,str:0,part:0,key:'G',bpm:60,a4:440,tol:'20',hold:'60',dots:'f',open:true,show:true,sens:6,
   pt:{},    // tempo chosen for each piece
   // progress
   hist:{},  // day -> {s: seconds, e: {exercise or piece: seconds}}

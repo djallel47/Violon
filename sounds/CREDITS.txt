@@ -1,0 +1,3 @@
+violin.mp3, soft.mp3, pizz.mp3: solo violin from VSCO 2 Community Edition by Versilian Studios.
+piano.mp3: upright piano sampled by Simon Dalzell of Ivy Audio, from the same library.
+https://github.com/sgossner/VSCO-2-CE   Released under CC0 1.0 (public domain). Shortened, tuned and levelled for this app.

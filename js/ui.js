@@ -40,6 +40,12 @@ bump('minD','mins',-1,1,30,len);bump('minU','mins',1,1,30,len);bump('stD','steps
 for(const[a,d]of[['spD',-4],['spU',4],['bpmD',-4],['bpmU',4]])$(a).onclick=()=>{const v=C(tempo()+d,40,208);if(piece())S.pt[S.ex]=v;else S.bpm=v;save();labels();place()};
 bump('aD','a4',-1,415,446);bump('aU','a4',1,415,446);
 $('aMe').onclick=()=>{const f=live&&hz(live.m),b=$('aMe');if(f>410&&f<450){S.a4=C(Math.round(f),415,446);save();labels()}else{b.textContent=F('No A heard','Pas de La');setTimeout(()=>b.textContent=F('Use mine','Mon La'),1600)}};
+// a new sound is heard straight away: three notes going up
+$('sound').value=S.sound;
+$('sound').onchange=async e=>{const id=S.sound=e.target.value,note=t=>$('soundNote').textContent=t;save();stopPlay();const a=ctx();
+  if(SOUNDS[id]&&!recorded[id])note(F('Loading…','Chargement…'));const ok=await loadSound(id);if(S.sound!==id)return;
+  note(ok?'':F('Could not be loaded. Check the connection.','Chargement impossible. Vérifiez la connexion.'));if(!ok)return;
+  mute=performance.now()+2600;[69,73,76].forEach((m,i)=>voice(m,a.currentTime+.05+i*.5,i<2?.5:1))};
 $('hear').onclick=()=>{const t=target();if(t)tone(t.m)};
 $('skip').onclick=()=>{if(S.ex==='strings')return sGo((sess.s+1)%4);if(!target()||pb.on)return;done[at]={skip:1,n:seq[at]};at++;clearNear();finish()};
 $('again').onclick=()=>{if(S.ex==='strings'){sessReset();S.os=null;save()}reset()};
@@ -59,7 +65,7 @@ document.fonts?.ready.then(()=>drawBoard());
   const lib=loadLibrary();
   if(!isEx(S.ex)){await lib;if(!piece()){S.ex=isEx(S.lastEx)?S.lastEx:'scale';S.part=0}else if(S.part>piece().lines)S.part=0}
   labels();reset();loop();
-  lib.then(()=>{labels();if(!$('lib').hidden)drawLibrary();remember()});
+  lib.then(()=>{labels();if(!$('lib').hidden)drawLibrary();return loadSound()}).then(remember);
 })();
 
 // ---------- offline copy and new versions ----------
