@@ -1,0 +1,15 @@
+{
+  "title": {"fr": "Doucement à l’Aviron", "en": "Lightly Row"},
+  "by": {"fr": "Chanson populaire", "en": "Folk song"},
+  "marking": "Moderato",
+  "key": "A",
+  "time": "C|",
+  "tempo": 80,
+  "unit": 4,
+  "lines": [
+    "nE5 C5 C5:2 | D5 B4 B4:2 | A4 B4 C5 D5 | E5 E5 E5:2",
+    "vE5 C5 C5 C5 | D5 B4 B4 B4 | A4 C5 E5 E5 | C5 C5 C5:2",
+    "B4 B4 B4 B4 | B4 C5 D5:2 | C5 C5 C5 C5 | C5 D5 E5:2",
+    "E5 C5 C5 C5 | D5 B4 B4 B4 | A4 C5 E5 E5 | C5 C5 C5:2"
+  ]
+}

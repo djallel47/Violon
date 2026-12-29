@@ -1,0 +1,13 @@
+{
+  "title": {"fr": "Chanson du Vent", "en": "Song of the Wind"},
+  "by": {"fr": "Chanson populaire", "en": "Folk song"},
+  "key": "A",
+  "time": "2/4",
+  "tempo": 60,
+  "unit": 8,
+  "lines": [
+    "nA4 B4 C5 D5 | E5 E5 E5 E5 | _F5 _D5 _A5 _F5 | E5:4 r:4",
+    "n_F5 _D5 _A5 _F5 | E5:4 r:4 | nE5 D5 D5 D5 | D5 C5 C5 C5 | C5 B4 B4 B4",
+    "A4 C5 E5:4 | nE5 D5 D5 D5 | D5 C5 C5 C5 | C5 B4 B4 B4 | A4:4 r:4 :|"
+  ]
+}
